@@ -9,7 +9,7 @@ const Joi = require('joi');
         price: Joi.number().required().min(0),
         image: Joi.string().allow("", null)
     }).required()
-});
+});  
 
 module.exports.reviewSchema = Joi.object({
   review: Joi.object({
