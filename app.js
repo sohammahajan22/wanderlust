@@ -77,7 +77,6 @@ app.get(
     res.render("listings/show.ejs", { listing });
   })
 );
-
 //Create Route
 app.post(
   "/listings",
