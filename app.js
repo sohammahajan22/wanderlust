@@ -53,7 +53,6 @@ const validateReview = (req, res, next) => {
     next();
   }
 };
-
 //Index Route
 app.get(
   "/listings",
