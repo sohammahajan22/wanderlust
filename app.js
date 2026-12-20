@@ -162,8 +162,8 @@ app.delete(
 //   console.log("sample was saved");
 //   res.send("successful testing");
 // });
-
 // 404 handler (sab routes ke baad)
+
 app.use((req, res, next) => {
   next(new ExpressError(404, "Page Not Found!"));
 }); 
