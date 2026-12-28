@@ -164,7 +164,7 @@ app.delete(
 // });
 // 404 handler (sab routes ke baad)
 
-app.use((req, res, next) => {
+app.use((req, res, next) => { 
   next(new ExpressError(404, "Page Not Found!"));
 }); 
 // Error handler (sabse last)
