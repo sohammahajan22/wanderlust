@@ -21,7 +21,7 @@ main()
   });
 async function main() {
   await mongoose.connect(MONGO_URL);
-}
+} 
 
 app.engine("ejs", ejsMate);
 app.set("view engine", "ejs");
